@@ -7,6 +7,8 @@
 <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/💬_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
 <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/▶️_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 
+# Oxylabs Proxy Manager: Chrome Proxy Extension
+
 ## Table of Contents
 - [Introduction](#introduction)
 - [Why this Extension](#why-this-extension)
@@ -17,6 +19,22 @@
 - [Switching Proxies](#switching-proxies)
 - [Deleting Saved Proxy](#deleting-saved-proxy)
 - [Refreshing Oxylabs Proxy](#refreshing-oxylabs-proxy)
+- [What is the Oxylabs Chrome proxy extension?](#what-is-the-oxylabs-chrome-proxy-extension)
+- [Practical use cases](#practical-use-cases)
+- [Why choose Oxylabs?](#why-choose-oxylabs)
+- [FAQ](#faq)
+- [Learn more](#learn-more)
+- [Contacts](#contacts)
+
+## What is the Oxylabs Chrome proxy extension?
+
+Proxy Manager is a Chrome proxy extension that lets you save a set of proxies and switch between
+them from the toolbar, in two clicks, without reopening Chrome's network settings each time.
+
+It is not tied to Oxylabs proxies: any proxy works, as long as you know the IP, the port and the
+credentials if there are any. When you do connect through an Oxylabs proxy, one extra control
+appears — refreshing the session to get a new IP. This guide covers installing it, adding one or
+several proxies, switching between them and removing them again.
 
 ## Introduction 
 Proxies are computers that act as an intermediary between you and the website that you are browsing. Using proxies can be beneficial in a variety of scenarios. One example is browsing securely. Another example is when you want to site that has geo-targeted content. 
@@ -111,4 +129,59 @@ If you are connected to an Oxylabs proxy server, you will see an additional butt
 
 When you connect to Oxylabs proxy server, you are allocated a proxy with specific IP. If you want to change the proxy, simply click Refresh Session to get a new proxy. 
 
+## Practical use cases
 
+| Use case | What you do in the extension |
+| --- | --- |
+| Checking how a page looks from another country | Save one proxy per market and switch between them |
+| Verifying ads and localized pricing | Connect through the market's proxy, then load the page normally |
+| Testing geo-restricted content | Switch proxy, reload, switch back — no browser restart |
+| Debugging a scraper | Browse manually through the same proxy your code uses |
+| Working with several providers | Save proxies from any source side by side; the extension is not Oxylabs-only |
+| Getting a fresh IP mid-session | Refresh the session, for Oxylabs proxies |
+
+## Why choose Oxylabs?
+
+- **One of the largest proxy pools on the market:** 175M+ residential IPs across 195 countries, with country, city, state, ZIP, ASN and coordinate-level targeting.
+- **Stability you can plan around:** an average 99.9% uptime, with 24/7 system maintenance by in-house engineers.
+- **Protocols you already use:** HTTP, HTTPS and SOCKS5, authenticated with a username and password or by whitelisting your IP.
+- **Transparent pricing:** see [pricing](https://oxylabs.io/pricing?utm_source=github&utm_medium=referral&utm_content=proxy-chrome-extension&groupid=877) for the current per-GB and per-IP rates.
+- **Support around the clock:** 24/7 support, trusted by 15,000+ clients globally.
+
+To evaluate our products before purchasing, you may request a free trial by submitting an inquiry. Free trials are subject to approval and involve no upfront commitment.
+
+## FAQ
+
+### Does this extension only work with Oxylabs proxies?
+
+No. Any proxy works — you need the IP, the port and the authentication details if the proxy requires
+them. Oxylabs proxies get one extra control: refreshing the session.
+
+### How many proxies can I save?
+
+Several, and switching between saved proxies takes two clicks. Adding multiple proxies is covered
+above.
+
+### Does it change proxy settings for my whole computer?
+
+No. It sets the proxy for Chrome, not for the operating system, so other applications are unaffected.
+
+### How do I stop using a proxy?
+
+Disconnect from the extension's menu, or delete the saved proxy entirely — both are covered above.
+
+### Where do I get proxy credentials?
+
+From the Oxylabs Dashboard if you are an Oxylabs customer, or from whichever provider issued the
+proxy.
+
+## Learn more
+
+- [Oxylabs Proxy Manager](https://oxylabs.io/products/chrome-proxy-extension?utm_source=github&utm_medium=referral&utm_content=proxy-chrome-extension&groupid=877)
+- [Pricing](https://oxylabs.io/pricing?utm_source=github&utm_medium=referral&utm_content=proxy-chrome-extension&groupid=877)
+- [Proxy documentation](https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=proxy-chrome-extension&groupid=877)
+- [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=proxy-chrome-extension&groupid=877)
+
+## Contacts
+
+If you have questions or need support, reach out at [support@oxylabs.io](mailto:support@oxylabs.io), through live chat on the [Oxylabs Dashboard](https://dashboard.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=proxy-chrome-extension&groupid=877), or join our [Discord community](https://discord.gg/Pds3gBmKMH). You can also watch on [YouTube](https://www.youtube.com/@oxylabs) and follow Oxylabs on [GitHub](https://github.com/oxylabs). For enterprise inquiries, contact your dedicated account manager.
