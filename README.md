@@ -100,6 +100,8 @@ Click the Proxy Manager icon on the toolbar and then select Manage Proxies. You 
 'If you are using Oxylabs proxy servers, you can add multiple country-specific proxy servers. For example, if you put us-pr.oxylabs.io under Proxy server IP and 10001 under Port, you will receive a US exit node with a sticky session. You can add another entry with proxy IP as fr-pr.oxylabs.io and port 40000. This will allow you to switch proxies between US and FR proxies.'
 The next section will walk you through the process of using any of these proxies and switch to another as needed. 
 
+If the countries are all you are switching between, you can cover them with a single entry instead. Oxylabs Residential and Mobile Proxies accept up to 20 comma-separated ISO 3166-1 alpha-2 country codes in the `cc` parameter of the username, so putting `pr.oxylabs.io` under Proxy server IP, `7777` under Port and `customer-USERNAME-cc-DE,FR,GB,US,LT` under Username gives you one proxy that rotates across all five markets. Exit nodes are distributed in proportion to the pool available in each country. Separate entries are still the way to go when you need to switch deliberately rather than rotate, or when you need a sticky session per country. See the [location settings documentation](https://developers.oxylabs.io/products/proxies/residential-proxies/location-settings?utm_source=github&utm_medium=referral&utm_content=proxy-chrome-extension&groupid=877).
+
 ## Switching Proxies 
 This section will explain how to switch proxies. 
 Once you enter multiple proxies in the Manage Proxies dashboard, you can switch proxies very easily. If you click the Oxylabs Proxy Manager icon, you will see all the proxies that you have entered.
